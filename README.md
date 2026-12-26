@@ -35,19 +35,13 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Caleb Tuyisingize**, a software developer passionate about designing, developing and maintaining practical software solutions.
+Hello! I'm **Caleb Tuyisingize**, a software developer focused on building reliable web applications, backend APIs, and practical systems.
 
-- 🎓 Advanced Diploma student in Information Technology at RP-Tumba College.
-- 💻 Software development trainee at The Gym Rwanda.
-- 🌐 Building full-stack web applications and RESTful APIs.
-- ⚙️ Interested in backend engineering, system architecture and scalable applications.
-- 🐍 Exploring Python, Artificial Intelligence and Machine Learning.
-- ☕ Developing my skills in Java and Spring Boot.
-- 🤖 Interested in building intelligent and data-driven applications.
-- 🐳 Interested in DevOps, Docker and software deployment.
-- 🚀 Always learning, building and improving.
-
-My goal is to build reliable, scalable and intelligent software that solves real-world problems.
+- 🎓 Year 3 Information Technology student (Advanced Diploma) at **RP-Tumba College**
+- 💻 Software development trainee at **The Gym Rwanda**
+- 🌐 Full-stack web development with RESTful APIs, system architecture, and database design
+- 🐍 Exploring Python, Artificial Intelligence, and Machine Learning alongside Java and Spring Boot
+- 🐳 Hands-on experience with Linux, Docker, and software deployment
 
 ---
 
@@ -55,53 +49,14 @@ My goal is to build reliable, scalable and intelligent software that solves real
 
 ## 🛠️ Technical Skills & Technologies
 
-### 💻 Programming Languages
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,php&theme=dark" alt="Programming Languages" />
-
-</div>
-
-### 🎨 Frontend Development
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=dark" alt="Frontend Development" />
-
-</div>
-
-### ⚙️ Backend Development
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,spring,laravel&theme=dark" alt="Backend Development" />
-
-</div>
-
-### 🗄️ Databases
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="Databases" />
-
-</div>
-
-### 🤖 Artificial Intelligence & Machine Learning
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&theme=dark" alt="AI and ML Tools" />
-
-</div>
-
-### 🐳 Tools & DevOps
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode&theme=dark" alt="Tools and DevOps" />
-
-</div>
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,java,js,ts,php&theme=dark" alt="Programming Languages" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=dark" alt="Frontend Development" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,spring,laravel&theme=dark" alt="Backend Development" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="Databases" /> |
+| **AI & ML** | <img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&theme=dark" alt="AI and ML Tools" /> |
+| **Tools & DevOps** | <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode&theme=dark" alt="Tools and DevOps" /> |
 
 ---
 
@@ -110,42 +65,23 @@ My goal is to build reliable, scalable and intelligent software that solves real
 ## 🚀 Featured Projects
 
 ### 1. Vortex Car Sharing
-
-A full-stack car-sharing platform designed to simplify vehicle booking and management.
-
-**Technologies:** React, TypeScript, Tailwind CSS, NestJS, PostgreSQL.
-
-- Developed frontend features for car discovery and booking management.
-- Worked on REST API integration.
-- Implemented booking validation and booking-state management.
-- Contributed to backend business logic and role-based access control.
+Full-stack car-sharing platform for vehicle discovery, availability filtering, and booking management.
+- **Stack:** React, TypeScript, Tailwind CSS, NestJS, PostgreSQL
+- **Highlights:** Built booking workflows, REST API integration, booking-state validation, and role-based access control.
 
 ### 2. MicroPowerManager
-
-An energy management platform focused on extending functionality through a modular, plugin-based architecture.
-
-**Technologies:** Backend development, plugin architecture, Docker and WhatsApp Cloud API integration.
-
-- Working on extensible software architecture.
-- Exploring communication channel integrations.
-- Contributing to plugin-based functionality.
-- Working on WhatsApp messaging capabilities.
+Modular energy management platform extended with channel integrations.
+- **Stack:** Backend architecture, Docker, WhatsApp Cloud API
+- **Highlights:** Contributed to plugin-based extensibility and WhatsApp messaging workflows.
 
 ### 3. INECOSYSTEM BRIDGES
-
-A platform designed to connect TVET institutions, students and private-sector opportunities.
-
-**Technologies:** React, TypeScript, Tailwind CSS, Express.js, Sequelize, PostgreSQL.
-
-- Building a platform that bridges education and industry.
-- Working on frontend and backend integration.
-- Contributing to a collaborative software development project.
+Collaborative platform connecting TVET institutions, students, and private-sector opportunities.
+- **Stack:** React, TypeScript, Tailwind CSS, Express.js, Sequelize, PostgreSQL
+- **Highlights:** Worked across frontend and backend integration in a team environment.
 
 ### 4. D-Lucky Game
-
-A web-based game project developed using modern web technologies.
-
-**Technologies:** Next.js, React, TypeScript.
+Interactive browser-based game built with modern frontend tooling.
+- **Stack:** Next.js, React, TypeScript
 
 ---
 
@@ -153,9 +89,9 @@ A web-based game project developed using modern web technologies.
 
 ## 🏆 Achievements & Recognition
 
-- 🥇 **OSEAS 2026 Hackathon:** Member of Team Bravos, recognized by EnAccess Foundation following the hackathon.
-- 💻 **The Gym Rwanda:** Participating in practical software engineering training and collaborative development.
-- 🚀 **Full-Stack Development:** Contributing to real-world software projects involving frontend, backend and database technologies.
+- 🥇 **OSEAS 2026 Hackathon:** Finalist with **Team Bravos**, recognized by the EnAccess Foundation.
+- 💻 **The Gym Rwanda:** Active trainee in full-stack engineering and collaborative code reviews.
+- 🚀 **Production & Academic Delivery:** Shipped web portals, APIs, and containerized services across coursework and team sprints.
 
 ---
 
@@ -163,9 +99,9 @@ A web-based game project developed using modern web technologies.
 
 ## 🎓 Education & Professional Development
 
-- **RP-Tumba College** — Advanced Diploma in Information Technology.
-- **The Gym Rwanda** — Software Development Training.
-- **Independent Learning** — Artificial Intelligence, Machine Learning, Java, Python and DevOps.
+- **RP-Tumba College** — Advanced Diploma in Information Technology
+- **The Gym Rwanda** — Software Development Training
+- **Self-Directed & Cloud Labs** — AI/ML, Java/Spring Boot, Linux server administration, and Kubernetes fundamentals
 
 ---
 
@@ -175,27 +111,15 @@ A web-based game project developed using modern web technologies.
 
 <div align="center">
 
-<!-- Replace YOUR_STATS_VERCEL_DOMAIN with your own deployed github-readme-stats instance if the public one rate-limits -->
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=caleb-tuyisingize&show_icons=true&theme=transparent&hide_border=true&title_color=4ADE80&icon_color=4ADE80&text_color=C9D1D9&rank_icon=github" alt="GitHub Stats" />
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=caleb-tuyisingize&theme=transparent&hide_border=true&ring=4ADE80&fire=4ADE80&currStreakLabel=4ADE80" alt="GitHub Streak Stats" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=caleb-tuyisingize&layout=compact&theme=transparent&hide_border=true&title_color=4ADE80&text_color=C9D1D9" alt="Top Languages" />
-
+<!-- Re-enable once your own self-hosted github-readme-stats & github-profile-trophy instances are configured:
 <br/><br/>
-
-<img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=caleb-tuyisingize&theme=transparent&hide_border=true&ring=4ADE80&fire=4ADE80&currStreakLabel=4ADE80" alt="GitHub Streak Stats" />
-
-</div>
-
----
-
-<!-- GITHUB TROPHIES -->
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<!-- Replace with your own self-hosted github-profile-trophy URL if public Vercel hits rate limits -->
-<img width="95%" src="https://github-profile-trophy.vercel.app/?username=caleb-tuyisingize&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub Trophies" />
+<img width="49%" src="https://YOUR_STATS_VERCEL_DOMAIN/api?username=caleb-tuyisingize&show_icons=true&theme=transparent&hide_border=true&title_color=4ADE80&icon_color=4ADE80&text_color=C9D1D9&rank_icon=github" alt="GitHub Stats" />
+<img width="49%" src="https://YOUR_STATS_VERCEL_DOMAIN/api/top-langs/?username=caleb-tuyisingize&layout=compact&theme=transparent&hide_border=true&title_color=4ADE80&text_color=C9D1D9" alt="Top Languages" />
+<br/><br/>
+<img width="95%" src="https://YOUR_TROPHY_VERCEL_DOMAIN/?username=caleb-tuyisingize&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub Trophies" />
+-->
 
 </div>
 
@@ -207,7 +131,7 @@ A web-based game project developed using modern web technologies.
 
 <div align="center">
 
-<!-- Requires the Platane/snk GitHub Action to push to the output branch first -->
+<!-- Requires a successful run of .github/workflows/snake.yml creating the `output` branch -->
 <img width="100%" src="https://raw.githubusercontent.com/caleb-tuyisingize/caleb-tuyisingize/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
 
 </div>
@@ -218,12 +142,10 @@ A web-based game project developed using modern web technologies.
 
 ## 📚 Currently Learning
 
-- 🤖 Artificial Intelligence and Machine Learning.
-- 🐍 Advanced Python development.
-- ☕ Java and Spring Boot.
-- 🐳 Docker and DevOps practices.
-- 🏗️ Backend architecture and scalable software systems.
-- 🌐 Advanced full-stack application development.
+- 🤖 Applied AI & Machine Learning workflows
+- ☕ Java & Spring Boot backend architecture
+- 🐳 Docker, CI/CD, and cloud-native deployment
+- 🏗️ Distributed & scalable API design
 
 ---
 
@@ -237,7 +159,7 @@ A web-based game project developed using modern web technologies.
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
-<a href="www.linkedin.com/in/caleb-tuyisingize-45b57b412">
+<a href="https://www.linkedin.com/in/caleb-tuyisingize-45b57b412">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
@@ -257,7 +179,7 @@ A web-based game project developed using modern web technologies.
 
 **Thanks for visiting my GitHub profile!**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4ADE80,50:15803D,100:052E16&height=120&section=footer" alt="Footer Banner" />
+<img width="100%" src="./assets/header.svg" alt="Footer Banner" />
 
 </div>
 
