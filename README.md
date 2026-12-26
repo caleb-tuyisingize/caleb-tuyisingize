@@ -4,29 +4,21 @@
 <!--              GITHUB PROFILE README                        -->
 <!-- ========================================================= -->
 
+
 <div align="center">
 
-<!-- ANIMATED HEADER -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:052E16,50:15803D,100:4ADE80&height=220&section=header&text=CALEB%20TUYISINGIZE&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descSize=16&descAlignY=58&animation=fadeIn" />
-
-<!-- TYPING ANIMATION -->
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=4ADE80&center=true&vCenter=true&width=750&height=60&lines=Full-Stack+Software+Developer;Backend+Engineering+Enthusiast;Python+%26+Java+Developer;Exploring+Artificial+Intelligence;Machine+Learning+Enthusiast;Building+Scalable+Software+Solutions" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=wave&color=0:052E16,50:15803D,100:4ADE80&height=220&section=header&text=CALEB%20TUYISINGIZE&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descSize=16&descAlignY=58&animation=fadeIn" alt="Caleb Tuyisingize profile banner"/>
 
 <br/>
 
-<!-- PROFILE VISITOR COUNTER -->
-
-<img src="https://komarev.com/ghpvc/?username=caleb-tuyisingize&label=PROFILE+VIEWS&color=16A34A&style=for-the-badge" />
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=4ADE80&center=true&vCenter=true&repeat=true&width=900&height=70&lines=Full-Stack+Software+Developer;Backend+Engineering+Enthusiast;Python+%26+Java+Developer;Exploring+Artificial+Intelligence;Machine+Learning+Enthusiast;Building+Scalable+Software+Solutions" alt="Animated introduction"/>
 
 <br/><br/>
 
-<a href="https://github.com/caleb-tuyisingize">
-  <img src="https://img.shields.io/github/followers/caleb-tuyisingize?label=Followers&style=social" />
-</a>
+<img src="https://komarev.com/ghpvc/?username=caleb-tuyisingize&label=PROFILE+VIEWS&color=16A34A&style=for-the-badge" alt="Profile views"/>
 
 </div>
+
 
 ---
 
