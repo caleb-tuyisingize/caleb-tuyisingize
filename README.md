@@ -1,4 +1,3 @@
-
 <!-- ========================================================= -->
 <!--                 CALEB TUYISINGIZE                         -->
 <!--              GITHUB PROFILE README                        -->
@@ -8,22 +7,24 @@
 
 <!-- ANIMATED HEADER -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:052E16,50:15803D,100:4ADE80&height=220&section=header&text=CALEB%20TUYISINGIZE&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descSize=16&descAlignY=58&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:052E16,50:15803D,100:4ADE80&height=220&section=header&text=CALEB%20TUYISINGIZE&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descSize=16&descAlignY=58&animation=fadeIn" alt="Caleb Tuyisingize Header" />
+
+<br/>
 
 <!-- TYPING ANIMATION -->
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=4ADE80&center=true&vCenter=true&width=750&height=60&lines=Full-Stack+Software+Developer;Backend+Engineering+Enthusiast;Python+%26+Java+Developer;Exploring+Artificial+Intelligence;Machine+Learning+Enthusiast;Building+Scalable+Software+Solutions" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=4ADE80&center=true&vCenter=true&width=750&height=60&lines=Full-Stack+Software+Developer;Backend+Engineering+Enthusiast;Python+%26+Java+Developer;Exploring+Artificial+Intelligence;Machine+Learning+Enthusiast;Building+Scalable+Software+Solutions" alt="Typing Animation" />
 
 <br/>
 
 <!-- PROFILE VISITOR COUNTER -->
 
-<img src="https://komarev.com/ghpvc/?username=caleb-tuyisingize&label=PROFILE+VIEWS&color=16A34A&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=caleb-tuyisingize&label=PROFILE+VIEWS&color=16A34A&style=for-the-badge" alt="Profile Views" />
 
 <br/><br/>
 
 <a href="https://github.com/caleb-tuyisingize">
-  <img src="https://img.shields.io/github/followers/caleb-tuyisingize?label=Followers&style=social" />
+  <img src="https://img.shields.io/github/followers/caleb-tuyisingize?label=Followers&style=social" alt="GitHub Followers" />
 </a>
 
 </div>
@@ -58,7 +59,7 @@ My goal is to build reliable, scalable and intelligent software that solves real
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,php&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,php&theme=dark" alt="Programming Languages" />
 
 </div>
 
@@ -66,7 +67,7 @@ My goal is to build reliable, scalable and intelligent software that solves real
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=dark" alt="Frontend Development" />
 
 </div>
 
@@ -74,7 +75,7 @@ My goal is to build reliable, scalable and intelligent software that solves real
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,spring,laravel&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,spring,laravel&theme=dark" alt="Backend Development" />
 
 </div>
 
@@ -82,7 +83,7 @@ My goal is to build reliable, scalable and intelligent software that solves real
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="Databases" />
 
 </div>
 
@@ -90,7 +91,7 @@ My goal is to build reliable, scalable and intelligent software that solves real
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&theme=dark" alt="AI and ML Tools" />
 
 </div>
 
@@ -98,7 +99,7 @@ My goal is to build reliable, scalable and intelligent software that solves real
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode&theme=dark" alt="Tools and DevOps" />
 
 </div>
 
@@ -174,13 +175,14 @@ A web-based game project developed using modern web technologies.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=caleb-tuyisingize&show_icons=true&theme=transparent&hide_border=true&title_color=4ADE80&icon_color=4ADE80&text_color=C9D1D9&rank_icon=github" />
+<!-- Replace YOUR_STATS_VERCEL_DOMAIN with your own deployed github-readme-stats instance if the public one rate-limits -->
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=caleb-tuyisingize&show_icons=true&theme=transparent&hide_border=true&title_color=4ADE80&icon_color=4ADE80&text_color=C9D1D9&rank_icon=github" alt="GitHub Stats" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=caleb-tuyisingize&layout=compact&theme=transparent&hide_border=true&title_color=4ADE80&text_color=C9D1D9" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=caleb-tuyisingize&layout=compact&theme=transparent&hide_border=true&title_color=4ADE80&text_color=C9D1D9" alt="Top Languages" />
 
 <br/><br/>
 
-<img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=caleb-tuyisingize&theme=transparent&hide_border=true&ring=4ADE80&fire=4ADE80&currStreakLabel=4ADE80" />
+<img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=caleb-tuyisingize&theme=transparent&hide_border=true&ring=4ADE80&fire=4ADE80&currStreakLabel=4ADE80" alt="GitHub Streak Stats" />
 
 </div>
 
@@ -192,7 +194,8 @@ A web-based game project developed using modern web technologies.
 
 <div align="center">
 
-<img width="95%" src="https://github-profile-trophy.vercel.app/?username=caleb-tuyisingize&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" />
+<!-- Replace with your own self-hosted github-profile-trophy URL if public Vercel hits rate limits -->
+<img width="95%" src="https://github-profile-trophy.vercel.app/?username=caleb-tuyisingize&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub Trophies" />
 
 </div>
 
@@ -204,19 +207,8 @@ A web-based game project developed using modern web technologies.
 
 <div align="center">
 
+<!-- Requires the Platane/snk GitHub Action to push to the output branch first -->
 <img width="100%" src="https://raw.githubusercontent.com/caleb-tuyisingize/caleb-tuyisingize/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-
-</div>
-
----
-
-<!-- WAKATIME -->
-
-## ⌨️ Coding Activity
-
-<div align="center">
-
-<img width="65%" src="https://github-readme-stats.vercel.app/api/wakatime?username=YOUR_WAKATIME_USERNAME&theme=transparent&hide_border=true&title_color=4ADE80&text_color=C9D1D9&layout=compact" alt="WakaTime Statistics" />
 
 </div>
 
@@ -242,15 +234,15 @@ A web-based game project developed using modern web technologies.
 <div align="center">
 
 <a href="https://github.com/caleb-tuyisingize">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="www.linkedin.com/in/caleb-tuyisingize-45b57b412">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="mailto:calebtuyisingize@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 </div>
@@ -265,7 +257,7 @@ A web-based game project developed using modern web technologies.
 
 **Thanks for visiting my GitHub profile!**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4ADE80,50:15803D,100:052E16&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4ADE80,50:15803D,100:052E16&height=120&section=footer" alt="Footer Banner" />
 
 </div>
 
