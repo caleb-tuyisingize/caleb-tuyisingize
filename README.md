@@ -1,20 +1,40 @@
-# Hi 👋, I'm Caleb Tuyisingize
 
-### Full-Stack Software Developer | Backend Engineering | AI & Machine Learning Enthusiast
+<!-- ========================================================= -->
+<!--                 CALEB TUYISINGIZE                         -->
+<!--              GITHUB PROFILE README                        -->
+<!-- ========================================================= -->
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=4ADE80&center=true&vCenter=true&width=700&lines=Full+Stack+Software+Developer;Building+Scalable+Web+Applications;Python+%26+Java+Developer;Exploring+AI+%26+Machine+Learning;Always+Learning+%26+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&pause=1000\&color=4ADE80\&center=true\&vCenter=true\&width=700\&lines=Full+Stack+Software+Developer;Building+Scalable+Web+Applications;Python+%26+Java+Developer;Exploring+AI+%26+Machine+Learning;Always+Learning+%26+Building)" alt="Typing SVG" />
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=caleb-tuyisingize&label=PROFILE+VIEWS&color=4ade80&style=flat](https://komarev.com/ghpvc/?username=caleb-tuyisingize\&label=PROFILE+VIEWS\&color=4ade80\&style=flat)" alt="Profile views" />
-\</p>
+<!-- ANIMATED HEADER -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:052E16,50:15803D,100:4ADE80&height=220&section=header&text=CALEB%20TUYISINGIZE&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descSize=16&descAlignY=58&animation=fadeIn" />
+
+<!-- TYPING ANIMATION -->
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=4ADE80&center=true&vCenter=true&width=750&height=60&lines=Full-Stack+Software+Developer;Backend+Engineering+Enthusiast;Python+%26+Java+Developer;Exploring+Artificial+Intelligence;Machine+Learning+Enthusiast;Building+Scalable+Software+Solutions" />
+
+<br/>
+
+<!-- PROFILE VISITOR COUNTER -->
+
+<img src="https://komarev.com/ghpvc/?username=caleb-tuyisingize&label=PROFILE+VIEWS&color=16A34A&style=for-the-badge" />
+
+<br/><br/>
+
+<a href="https://github.com/caleb-tuyisingize">
+  <img src="https://img.shields.io/github/followers/caleb-tuyisingize?label=Followers&style=social" />
+</a>
+
+</div>
 
 ---
 
+<!-- ABOUT ME -->
+
 ## 👨‍💻 About Me
 
-I'm a software developer passionate about designing, developing and maintaining practical software solutions.
+Hello! I'm **Caleb Tuyisingize**, a software developer passionate about designing, developing and maintaining practical software solutions.
 
 - 🎓 Advanced Diploma student in Information Technology at RP-Tumba College.
 - 💻 Software development trainee at The Gym Rwanda.
@@ -22,50 +42,69 @@ I'm a software developer passionate about designing, developing and maintaining 
 - ⚙️ Interested in backend engineering, system architecture and scalable applications.
 - 🐍 Exploring Python, Artificial Intelligence and Machine Learning.
 - ☕ Developing my skills in Java and Spring Boot.
+- 🤖 Interested in building intelligent and data-driven applications.
 - 🐳 Interested in DevOps, Docker and software deployment.
 - 🚀 Always learning, building and improving.
 
----
-
-## 🛠️ Technical Skills
-
-### Programming Languages
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,js,ts,php](https://skillicons.dev/icons?i=python,java,js,ts,php)" alt="Programming languages" />
-\</p>
-
-### Frontend Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind)" alt="Frontend technologies" />
-\</p>
-
-### Backend Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,nestjs,express,spring,laravel](https://skillicons.dev/icons?i=nodejs,nestjs,express,spring,laravel)" alt="Backend technologies" />
-\</p>
-
-### Databases
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb](https://skillicons.dev/icons?i=postgres,mysql,mongodb)" alt="Databases" />
-\</p>
-
-### AI & Machine Learning
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,tensorflow,sklearn](https://skillicons.dev/icons?i=python,tensorflow,sklearn)" alt="AI and machine learning" />
-\</p>
-
-### Tools & DevOps
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,vscode](https://skillicons.dev/icons?i=git,github,docker,linux,vscode)" alt="Development tools" />
-\</p>
+My goal is to build reliable, scalable and intelligent software that solves real-world problems.
 
 ---
+
+<!-- TECH STACK -->
+
+## 🛠️ Technical Skills & Technologies
+
+### 💻 Programming Languages
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,php&theme=dark" />
+
+</div>
+
+### 🎨 Frontend Development
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=dark" />
+
+</div>
+
+### ⚙️ Backend Development
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,spring,laravel&theme=dark" />
+
+</div>
+
+### 🗄️ Databases
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" />
+
+</div>
+
+### 🤖 Artificial Intelligence & Machine Learning
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&theme=dark" />
+
+</div>
+
+### 🐳 Tools & DevOps
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode&theme=dark" />
+
+</div>
+
+---
+
+<!-- FEATURED PROJECTS -->
 
 ## 🚀 Featured Projects
 
@@ -84,11 +123,12 @@ A full-stack car-sharing platform designed to simplify vehicle booking and manag
 
 An energy management platform focused on extending functionality through a modular, plugin-based architecture.
 
-**Technologies:** Python, backend development, plugin architecture.
+**Technologies:** Backend development, plugin architecture, Docker and WhatsApp Cloud API integration.
 
 - Working on extensible software architecture.
 - Exploring communication channel integrations.
 - Contributing to plugin-based functionality.
+- Working on WhatsApp messaging capabilities.
 
 ### 3. INECOSYSTEM BRIDGES
 
@@ -108,6 +148,8 @@ A web-based game project developed using modern web technologies.
 
 ---
 
+<!-- ACHIEVEMENTS -->
+
 ## 🏆 Achievements & Recognition
 
 - 🥇 **OSEAS 2026 Hackathon:** Member of Team Bravos, recognized by EnAccess Foundation following the hackathon.
@@ -115,6 +157,8 @@ A web-based game project developed using modern web technologies.
 - 🚀 **Full-Stack Development:** Contributing to real-world software projects involving frontend, backend and database technologies.
 
 ---
+
+<!-- EDUCATION -->
 
 ## 🎓 Education & Professional Development
 
@@ -124,29 +168,61 @@ A web-based game project developed using modern web technologies.
 
 ---
 
-## 📊 GitHub Statistics
+<!-- GITHUB ANALYTICS -->
 
-\<p align="center">
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=caleb-tuyisingize&show_icons=true&theme=transparent&hide_border=true&title_color=4ade80&icon_color=4ade80&text_color=c9d1d9](https://github-readme-stats.vercel.app/api?username=caleb-tuyisingize\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=4ade80\&icon_color=4ade80\&text_color=c9d1d9)" alt="GitHub statistics" />
+## 📊 GitHub Analytics
 
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=caleb-tuyisingize&layout=compact&theme=transparent&hide_border=true&title_color=4ade80&text_color=c9d1d9](https://github-readme-stats.vercel.app/api/top-langs/?username=caleb-tuyisingize\&layout=compact\&theme=transparent\&hide_border=true\&title_color=4ade80\&text_color=c9d1d9)" alt="Top programming languages" />
-\</p>
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=caleb-tuyisingize&show_icons=true&theme=transparent&hide_border=true&title_color=4ADE80&icon_color=4ADE80&text_color=C9D1D9&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=caleb-tuyisingize&layout=compact&theme=transparent&hide_border=true&title_color=4ADE80&text_color=C9D1D9" />
+
+<br/><br/>
+
+<img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=caleb-tuyisingize&theme=transparent&hide_border=true&ring=4ADE80&fire=4ADE80&currStreakLabel=4ADE80" />
+
+</div>
 
 ---
+
+<!-- GITHUB TROPHIES -->
 
 ## 🏆 GitHub Trophies
 
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=caleb-tuyisingize&theme=darkhub&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=caleb-tuyisingize\&theme=darkhub\&no-frame=true\&row=1\&column=6)" alt="GitHub trophies" />
-\</p>
+<div align="center">
+
+<img width="95%" src="https://github-profile-trophy.vercel.app/?username=caleb-tuyisingize&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" />
+
+</div>
 
 ---
 
-## 🐍 Contribution Graph
+<!-- CONTRIBUTION SNAKE -->
 
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/caleb-tuyisingize/caleb-tuyisingize/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/caleb-tuyisingize/caleb-tuyisingize/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution snake" /> \</p>
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/caleb-tuyisingize/caleb-tuyisingize/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+
+</div>
 
 ---
+
+<!-- WAKATIME -->
+
+## ⌨️ Coding Activity
+
+<div align="center">
+
+<img width="65%" src="https://github-readme-stats.vercel.app/api/wakatime?username=YOUR_WAKATIME_USERNAME&theme=transparent&hide_border=true&title_color=4ADE80&text_color=C9D1D9&layout=compact" alt="WakaTime Statistics" />
+
+</div>
+
+---
+
+<!-- CURRENTLY LEARNING -->
 
 ## 📚 Currently Learning
 
@@ -155,11 +231,44 @@ A web-based game project developed using modern web technologies.
 - ☕ Java and Spring Boot.
 - 🐳 Docker and DevOps practices.
 - 🏗️ Backend architecture and scalable software systems.
+- 🌐 Advanced full-stack application development.
 
 ---
 
+<!-- CONNECT WITH ME -->
+
 ## 🤝 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/caleb-tuyisingize](https://github.com/caleb-tuyisingize)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a> \</p>
+<div align="center">
 
-\<p align="center">   \<b>Building. Learning. Innovating. 🚀\</b> \</p>
+<a href="https://github.com/caleb-tuyisingize">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<!-- FOOTER -->
+
+<div align="center">
+
+### 💚 Building. Learning. Innovating.
+
+**Thanks for visiting my GitHub profile!**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4ADE80,50:15803D,100:052E16&height=120&section=footer" />
+
+</div>
+
+<!-- ========================================================= -->
+<!--                    END OF README                          -->
+<!-- ========================================================= -->
