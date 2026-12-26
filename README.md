@@ -7,7 +7,7 @@
 
 <!-- ANIMATED HEADER -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:052E16,50:15803D,100:4ADE80&height=220&section=header&text=CALEB%20TUYISINGIZE&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descSize=16&descAlignY=58&animation=fadeIn" alt="Caleb Tuyisingize Header" />
+<img width="100%" src="./assets/header.svg" alt="Caleb Tuyisingize Header" />
 
 <br/>
 
