@@ -179,7 +179,7 @@ Interactive browser-based game built with modern frontend tooling.
 
 **Thanks for visiting my GitHub profile!**
 
-<img width="100%" src="./assets/header.svg" alt="Footer Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4ADE80,50:15803D,100:052E16&height=120&section=footer" alt="Footer Banner" />
 
 </div>
 
